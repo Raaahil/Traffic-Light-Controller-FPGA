@@ -1,134 +1,132 @@
-# FPGA-Based Traffic Light Controller with Emergency Vehicle Priority
+# Traffic Light Controller with Emergency Vehicle Priority System
 
-A hardware design project implementing a Finite State Machine (FSM) based Traffic Light Controller using **VHDL** in **AMD Vivado 2023.2**. The controller manages a two-road intersection and incorporates an emergency vehicle priority mechanism to ensure uninterrupted passage for emergency traffic.
-
-The project demonstrates the complete FPGA design workflow, including RTL design, behavioral simulation, synthesis, and digital hardware verification.
+A VHDL-based intelligent Traffic Light Controller designed using a Finite State Machine (FSM) to efficiently manage traffic flow while providing priority to emergency vehicles such as ambulances, fire trucks, and police vehicles. The project was implemented and verified using **AMD Vivado 2023.2**.
 
 ---
 
 ## Project Overview
 
-The objective of this project is to design a reliable traffic signal controller capable of operating a two-way road intersection while supporting emergency vehicle priority.
+Conventional traffic light systems operate on fixed timing sequences and cannot respond to emergency situations. This project introduces an intelligent traffic control system capable of detecting emergency vehicle requests and dynamically overriding the normal traffic sequence to provide immediate right-of-way.
 
-The controller is implemented as a synchronous Finite State Machine (FSM) and verified through simulation before synthesis.
+The controller is implemented using VHDL and follows a modular architecture suitable for FPGA implementation.
 
 ---
 
 ## Key Features
 
-- FSM-based Traffic Signal Controller
-- Two-Road Intersection Control
-- Emergency Vehicle Priority Logic
-- Synchronous Digital Design
+- Intelligent Traffic Signal Control
+- Emergency Vehicle Priority
+- Finite State Machine (FSM) Based Design
+- Automatic Signal Transition
+- RTL Design using VHDL
 - Behavioral Simulation
-- RTL Design Verification
-- Synthesized Hardware Design
-- Modular VHDL Implementation
+- FPGA Compatible Implementation
+- Modular Architecture
 
 ---
 
-## Design Flow
+## Technologies Used
 
-1. Requirement Analysis
-2. FSM Design
-3. VHDL Coding
-4. Behavioral Simulation
-5. RTL Verification
-6. Logic Synthesis
-7. Design Validation
-
----
-
-## Technology Stack
-
-| Category | Technology |
-|----------|------------|
-| HDL | VHDL |
-| Design Tool | AMD Vivado 2023.2 |
-| Design Methodology | Finite State Machine (FSM) |
-| Domain | FPGA & Digital System Design |
+- VHDL
+- AMD Vivado 2023.2
+- Artix-7 FPGA
+- RTL Design
+- Digital Electronics
+- Finite State Machine (FSM)
 
 ---
 
-## Project Structure
+## Project Architecture
 
-```text
-Traffic-Light-Controller-FPGA
-│
-├── traffic_light.vhd
-├── traffic_light_tb.vhd
-├── Block Diagram.png
-├── SIMULATION WAVEFORM.png
-├── RTL SCHEMATIC.png
-├── SYNTHESIZED SCHEMATIC.png
-├── README.md
-└── LICENSE
-```
+Traffic Light Controller
 
----
+├── FSM Controller
 
-# Block Diagram
+├── Signal Timer
 
-![Block Diagram](Block%20Diagram.png)
+├── Emergency Vehicle Detection
+
+├── Priority Logic
+
+└── Traffic Signal Output
 
 ---
 
-# Behavioral Simulation
+## Working Principle
 
-![Simulation](SIMULATION%20WAVEFORM.png)
-
----
-
-# RTL Schematic
-
-![RTL](RTL%20SCHEMATIC.png)
-
----
-
-# Synthesized Design
-
-![Synthesis](SYNTHESIZED%20SCHEMATIC.png)
+1. The controller normally operates in a predefined traffic signal sequence.
+2. A timer controls the duration of each traffic signal.
+3. When an emergency vehicle request is detected, the priority logic immediately interrupts the normal sequence.
+4. The corresponding lane receives a green signal while all other directions remain stopped.
+5. After the emergency condition is cleared, the controller safely resumes the normal traffic cycle.
+6. The complete design is verified through behavioral simulation in AMD Vivado.
 
 ---
 
-## Functional Description
+## Skills Demonstrated
 
-The controller operates through five FSM states.
-
-| State | Operation |
-|-------|-----------|
-| S0 | Road A Green, Road B Red |
-| S1 | Road A Yellow, Road B Red |
-| S2 | Road A Red, Road B Green |
-| S3 | Road A Red, Road B Yellow |
-| S4 | Emergency Vehicle Priority |
-
-Whenever the emergency input is asserted, the controller immediately transfers control to the emergency state, allowing priority movement while maintaining deterministic FSM behavior.
-
----
-
-## Learning Outcomes
-
-This project provided practical experience in:
-
-- FPGA Design Flow
+- VHDL Programming
+- RTL Design
+- FPGA Development
+- Finite State Machine (FSM)
 - Digital Logic Design
-- FSM Architecture
-- RTL Development
-- Hardware Simulation
-- VHDL Coding
-- Logic Synthesis
+- Traffic Control Algorithms
+- Simulation & Verification
+- Hardware-Oriented System Design
+
+---
+
+## Applications
+
+- Smart City Traffic Management
+- Intelligent Transportation Systems (ITS)
+- Emergency Vehicle Routing
+- Urban Traffic Signal Control
+- FPGA Learning and Research
+- Digital Electronics Education
 
 ---
 
 ## Future Enhancements
 
-- Adaptive Traffic Signal Timing
 - Vehicle Density Detection
-- Pedestrian Crossing Module
-- Four-Way Intersection Support
-- FPGA Board Deployment
-- IoT-Based Smart Traffic Monitoring
+- AI-Based Traffic Optimization
+- IoT-Based Traffic Monitoring
+- Sensor Integration
+- Pedestrian Crossing Control
+- Multiple Intersection Coordination
+- Real-Time FPGA Deployment
+
+---
+
+## Repository Structure
+
+```
+Traffic-Light-Controller/
+│── Source_Code/
+│── Testbench/
+│── Simulation/
+│── RTL/
+│── Images/
+│── Documentation/
+└── README.md
+```
+
+---
+
+## Screenshots
+
+### RTL Schematic
+
+> *(Add RTL Screenshot Here)*
+
+### Simulation Waveform
+
+> *(Add Simulation Waveform Here)*
+
+### State Diagram
+
+> *(Add FSM State Diagram Here)*
 
 ---
 
@@ -136,10 +134,14 @@ This project provided practical experience in:
 
 **Mohammad Rahil Khan**
 
-Electronics & Computer Engineering
+Final Year B.Tech – Electronics & Computer Engineering
+
+MIT Chhatrapati Sambhajinagar
+
+GitHub: https://github.com/Raaahil
 
 ---
 
 ## License
 
-Distributed under the MIT License.
+This project is developed for academic, research, and learning purposes.
